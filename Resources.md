@@ -8,3 +8,19 @@ They both tell the story that geographic division lines and names were highly dy
 
 Historic scanned maps
 =====================
+http://kartverket.no/Kart/Historiske-kart/
+
+
+Other info about boundaries
+================
+* Political / Administrative
+                Old: Stift - Amt [older: Len] - Fogderi (bailiwick) - Herred [https://no.wikipedia.org/wiki/Fogderi][https://no.wikipedia.org/wiki/Amt]
+                Today: Fylke (county) - Kommune (municipality)
+ 
+* Ecclestiastical / Church
+                Old: Stift - Prosti (deanery) - Prestegjeld (clerical district) - Sokn (parish) [https://no.wikipedia.org/wiki/Prestegjeld_%28Norge%29][https://lokalhistoriewiki.no/index.php/Leksikon:Prestegjeld]
+                Today: Bispedømme (diocese) - Prosti (deanery) - Sokn (parish) [https://en.wikipedia.org/wiki/Church_of_Norway][https://no.wikipedia.org/wiki/Prosti]
+ 
+* Legal / Court district
+                Old: Amt - Fogderi - (Bygdeting)/Tinglag - Sorenskriveri [https://no.wikipedia.org/wiki/Tinglag][https://lokalhistoriewiki.no/index.php/Leksikon:Tinglag]
+                Today:
