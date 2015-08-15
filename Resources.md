@@ -8,8 +8,13 @@ They both tell the story that geographic division lines and names were highly dy
 
 Historic scanned maps
 =====================
-http://kartverket.no/Kart/Historiske-kart/
+- http://kartverket.no/Kart/Historiske-kart/
 
+- http://www.disnorge.no/cms/lastned_amtskart.html
+
+- Friis' etnographic maps of Finmarken Amt 1861:
+Information: http://www.dokpro.uio.no/omfriis.html
+The maps: http://www.dokpro.uio.no/friiskartene/1861/1861oversikt.html
 
 Other info about boundaries
 ================
