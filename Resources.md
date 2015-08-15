@@ -21,6 +21,7 @@ Other info about boundaries
 * Political / Administrative
                 Old: Stift - Amt [older: Len] - Fogderi (bailiwick) - Herred [https://no.wikipedia.org/wiki/Fogderi][https://no.wikipedia.org/wiki/Amt]
                 Today: Fylke (county) - Kommune (municipality)
+                https://en.wikipedia.org/wiki/Counties_of_Norway
  
 * Ecclestiastical / Church
                 Old: Stift - Prosti (deanery) - Prestegjeld (clerical district) - Sokn (parish) [https://no.wikipedia.org/wiki/Prestegjeld_%28Norge%29][https://lokalhistoriewiki.no/index.php/Leksikon:Prestegjeld]
